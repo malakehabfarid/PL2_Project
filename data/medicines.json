@@ -1,0 +1,112 @@
+[
+  {
+    "id": 101,
+    "code": "MED001",
+    "name": "Paracetamol 500mg",
+    "category": "Pain Relief",
+    "price": 25.0,
+    "quantity": 120,
+    "minStock": 20,
+    "expirationDate": "2027-08-31",
+    "supplierId": 201
+  },
+  {
+    "id": 102,
+    "code": "MED002",
+    "name": "Ibuprofen 400mg",
+    "category": "Pain Relief",
+    "price": 38.0,
+    "quantity": 105,
+    "minStock": 15,
+    "expirationDate": "2027-06-30",
+    "supplierId": 201
+  },
+  {
+    "id": 103,
+    "code": "MED003",
+    "name": "Vitamin C 1000mg",
+    "category": "Vitamins",
+    "price": 65.5,
+    "quantity": 45,
+    "minStock": 15,
+    "expirationDate": "2027-05-15",
+    "supplierId": 202
+  },
+  {
+    "id": 104,
+    "code": "MED004",
+    "name": "Multivitamin Tablets",
+    "category": "Vitamins",
+    "price": 90.0,
+    "quantity": 60,
+    "minStock": 20,
+    "expirationDate": "2027-11-30",
+    "supplierId": 202
+  },
+  {
+    "id": 105,
+    "code": "MED005",
+    "name": "Cough Syrup",
+    "category": "Cold \u0026 Flu",
+    "price": 48.0,
+    "quantity": 8,
+    "minStock": 10,
+    "expirationDate": "2027-01-20",
+    "supplierId": 203
+  },
+  {
+    "id": 106,
+    "code": "MED006",
+    "name": "Nasal Spray",
+    "category": "Cold \u0026 Flu",
+    "price": 42.0,
+    "quantity": 35,
+    "minStock": 10,
+    "expirationDate": "2027-04-30",
+    "supplierId": 203
+  },
+  {
+    "id": 107,
+    "code": "MED007",
+    "name": "Antiseptic Solution",
+    "category": "First Aid",
+    "price": 32.0,
+    "quantity": 30,
+    "minStock": 10,
+    "expirationDate": "2026-12-20",
+    "supplierId": 204
+  },
+  {
+    "id": 108,
+    "code": "MED008",
+    "name": "Adhesive Bandages",
+    "category": "First Aid",
+    "price": 18.0,
+    "quantity": 100,
+    "minStock": 25,
+    "expirationDate": "2028-02-28",
+    "supplierId": 204
+  },
+  {
+    "id": 109,
+    "code": "MED009",
+    "name": "Calcium Tablets",
+    "category": "Supplements",
+    "price": 72.0,
+    "quantity": 50,
+    "minStock": 15,
+    "expirationDate": "2027-09-30",
+    "supplierId": 205
+  },
+  {
+    "id": 110,
+    "code": "MED010",
+    "name": "ORS Sachets",
+    "category": "Digestive Health",
+    "price": 12.0,
+    "quantity": 90,
+    "minStock": 20,
+    "expirationDate": "2027-03-31",
+    "supplierId": 205
+  }
+]

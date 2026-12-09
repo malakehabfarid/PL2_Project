@@ -1,0 +1,112 @@
+[
+    {
+        "id": 201,
+        "name": "Cairo Medical Supplies",
+        "phone": "0223456789",
+        "email": "sales@cairomedical.local",
+        "address": "Cairo, Egypt",
+        "medicineIds": [
+            101,
+            102
+        ]
+    },
+    {
+        "id": 202,
+        "name": "Health Plus Company",
+        "phone": "0223456790",
+        "email": "info@healthplus.local",
+        "address": "Giza, Egypt",
+        "medicineIds": [
+            103,
+            104
+        ]
+    },
+    {
+        "id": 203,
+        "name": "Modern Pharma",
+        "phone": "0223456791",
+        "email": "contact@modernpharma.local",
+        "address": "Alexandria, Egypt",
+        "medicineIds": [
+            105,
+            106
+        ]
+    },
+    {
+        "id": 204,
+        "name": "Pharma Supplier 4",
+        "phone": "0234500204",
+        "email": "sales204@supplier.local",
+        "address": "Cairo, Egypt",
+        "medicineIds": [
+            107,
+            108
+        ]
+    },
+    {
+        "id": 205,
+        "name": "Pharma Supplier 5",
+        "phone": "0234500205",
+        "email": "sales205@supplier.local",
+        "address": "Giza, Egypt",
+        "medicineIds": [
+            109,
+            110
+        ]
+    },
+    {
+        "id": 206,
+        "name": "Pharma Supplier 6",
+        "phone": "0234500206",
+        "email": "sales206@supplier.local",
+        "address": "Alexandria, Egypt",
+        "medicineIds": [
+            111,
+            112
+        ]
+    },
+    {
+        "id": 207,
+        "name": "Pharma Supplier 7",
+        "phone": "0234500207",
+        "email": "sales207@supplier.local",
+        "address": "Tanta, Egypt",
+        "medicineIds": [
+            113,
+            114
+        ]
+    },
+    {
+        "id": 208,
+        "name": "Pharma Supplier 8",
+        "phone": "0234500208",
+        "email": "sales208@supplier.local",
+        "address": "Mansoura, Egypt",
+        "medicineIds": [
+            115,
+            116
+        ]
+    },
+    {
+        "id": 209,
+        "name": "Pharma Supplier 9",
+        "phone": "0234500209",
+        "email": "sales209@supplier.local",
+        "address": "Aswan, Egypt",
+        "medicineIds": [
+            117,
+            118
+        ]
+    },
+    {
+        "id": 210,
+        "name": "Pharma Supplier 10",
+        "phone": "0234500210",
+        "email": "sales210@supplier.local",
+        "address": "Fayoum, Egypt",
+        "medicineIds": [
+            119,
+            120
+        ]
+    }
+]

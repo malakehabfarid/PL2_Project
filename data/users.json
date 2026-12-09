@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "name": "System Admin",
+    "username": "admin",
+    "password": "admin123",
+    "role": "ADMIN",
+    "phone": "01000000001",
+    "email": "admin@pharmacy.local",
+    "active": true
+  },
+  {
+    "id": 2,
+    "name": "Ahmed Ali",
+    "username": "pharmacist1",
+    "password": "pharm123",
+    "role": "PHARMACIST",
+    "phone": "01000000002",
+    "email": "ahmed@pharmacy.local",
+    "active": true
+  },
+  {
+    "id": 3,
+    "name": "Mona Hassan",
+    "username": "employee1",
+    "password": "emp123",
+    "role": "EMPLOYEE",
+    "phone": "01000000003",
+    "email": "mona@pharmacy.local",
+    "active": true
+  },
+  {
+    "id": 4,
+    "name": "Omar Demo",
+    "username": "pharmacist3",
+    "password": "demo123",
+    "role": "PHARMACIST",
+    "phone": "01000000004",
+    "email": "user4@pharmacy.local",
+    "active": true
+  },
+  {
+    "id": 5,
+    "name": "Sara Demo",
+    "username": "pharmacist4",
+    "password": "demo123",
+    "role": "PHARMACIST",
+    "phone": "01000000005",
+    "email": "user5@pharmacy.local",
+    "active": true
+  },
+  {
+    "id": 6,
+    "name": "Youssef Demo",
+    "username": "pharmacist5",
+    "password": "demo123",
+    "role": "PHARMACIST",
+    "phone": "01000000006",
+    "email": "user6@pharmacy.local",
+    "active": true
+  },
+  {
+    "id": 7,
+    "name": "Nour Demo",
+    "username": "pharmacist6",
+    "password": "demo123",
+    "role": "PHARMACIST",
+    "phone": "01000000007",
+    "email": "user7@pharmacy.local",
+    "active": true
+  },
+  {
+    "id": 8,
+    "name": "Hana Demo",
+    "username": "employee5",
+    "password": "demo123",
+    "role": "EMPLOYEE",
+    "phone": "01000000008",
+    "email": "user8@pharmacy.local",
+    "active": true
+  },
+  {
+    "id": 9,
+    "name": "Karim Demo",
+    "username": "employee6",
+    "password": "demo123",
+    "role": "EMPLOYEE",
+    "phone": "01000000009",
+    "email": "user9@pharmacy.local",
+    "active": true
+  },
+  {
+    "id": 10,
+    "name": "Salma Demo",
+    "username": "employee7",
+    "password": "demo123",
+    "role": "EMPLOYEE",
+    "phone": "01000000010",
+    "email": "user10@pharmacy.local",
+    "active": true
+  }
+]
