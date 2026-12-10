@@ -5,7 +5,7 @@
     "name": "Paracetamol 500mg",
     "category": "Pain Relief",
     "price": 25.0,
-    "quantity": 120,
+    "quantity": 50,
     "minStock": 20,
     "expirationDate": "2027-08-31",
     "supplierId": 201
@@ -16,7 +16,7 @@
     "name": "Ibuprofen 400mg",
     "category": "Pain Relief",
     "price": 38.0,
-    "quantity": 105,
+    "quantity": 90,
     "minStock": 15,
     "expirationDate": "2027-06-30",
     "supplierId": 201
@@ -27,7 +27,7 @@
     "name": "Vitamin C 1000mg",
     "category": "Vitamins",
     "price": 65.5,
-    "quantity": 45,
+    "quantity": 25,
     "minStock": 15,
     "expirationDate": "2027-05-15",
     "supplierId": 202
@@ -108,5 +108,16 @@
     "minStock": 20,
     "expirationDate": "2027-03-31",
     "supplierId": 205
+  },
+  {
+    "id": 111,
+    "code": "MED011",
+    "name": "panadol",
+    "category": "skinCare",
+    "price": 30.0,
+    "quantity": 12,
+    "minStock": 5,
+    "expirationDate": "2023-12-11",
+    "supplierId": 206
   }
 ]

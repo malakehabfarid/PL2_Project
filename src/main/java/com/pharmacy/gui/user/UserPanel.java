@@ -6,7 +6,6 @@ import com.pharmacy.service.UserService;
 import javax.swing.*;
 import javax.swing.table.DefaultTableModel;
 import java.awt.*;
-import java.util.List;
 
 public class UserPanel extends JPanel {
 
@@ -16,20 +15,23 @@ public class UserPanel extends JPanel {
 
     public UserPanel() {
         setLayout(new BorderLayout(8, 8));
-        add(new JLabel("User Management"), BorderLayout.NORTH);
+        add(Ui.heading("User Management"), BorderLayout.NORTH);
         add(new JScrollPane(table), BorderLayout.CENTER);
-        JPanel buttons = new JPanel();
-        JButton add = new JButton("Add"), edit = new JButton("Update"), del = new JButton("Delete"), refresh = new JButton("Refresh");
-        buttons.add(add);
-        buttons.add(edit);
-        buttons.add(del);
-        buttons.add(refresh);
-        add(buttons, BorderLayout.SOUTH);
-        add.addActionListener(e -> addUser());
-        edit.addActionListener(e -> editUser());
-        del.addActionListener(e -> deleteUser());
-        refresh.addActionListener(e -> load());
+        JPanel b = new JPanel();
+        b.setBackground(Ui.LIGHT);
+        JButton a = Ui.button("Add"), u = Ui.button("Update"), d = Ui.button("Delete"), r = Ui.button("Refresh");
+        for (JButton x : new JButton[]{a, u, d, r}) {
+            b.add(x);
+        }
+        add(b, BorderLayout.SOUTH);
+        a.addActionListener(e -> addUser());
+        u.addActionListener(e -> editUser());
+        d.addActionListener(e -> deleteUser());
+        r.addActionListener(e -> load());
         load();
+        table.setRowHeight(27);
+        table.getTableHeader().setBackground(Ui.NAVY);
+        table.getTableHeader().setForeground(Ui.NAVY);
     }
 
     private void load() {
@@ -39,27 +41,19 @@ public class UserPanel extends JPanel {
         }
     }
 
+    private JTextField f(String s) {
+        return new JTextField(s, 18);
+    }
+
     private void addUser() {
         try {
-            String name = Ui.ask(this, "Name:");
-            if (name == null) {
+            JTextField n = f(""), un = f(""), pw = f(""), ph = f(""), em = f("");
+            JComboBox<Role> role = new JComboBox<>(Role.values());
+            JCheckBox active = new JCheckBox("Active", true);
+            if (!Ui.form(this, "Add User", "Add", new JComponent[]{n, un, pw, role, ph, em, active}, new String[]{"Full Name", "Username", "Password", "Role", "Phone", "Email", "Account Status"})) {
                 return;
             }
-            String username = Ui.ask(this, "Username:");
-            if (username == null) {
-                return;
-            }
-            String password = Ui.ask(this, "Password:");
-            if (password == null) {
-                return;
-            }
-            Role role = (Role) JOptionPane.showInputDialog(this, "Role:", "User Role", JOptionPane.QUESTION_MESSAGE, null, Role.values(), Role.EMPLOYEE);
-            if (role == null) {
-                return;
-            }
-            String phone = Ui.ask(this, "Phone:");
-            String email = Ui.ask(this, "Email:");
-            service.addUser(new User(0, name, username, password, role, phone, email, true));
+            service.addUser(new User(0, n.getText().trim(), un.getText().trim(), pw.getText(), (Role) role.getSelectedItem(), ph.getText().trim(), em.getText().trim(), active.isSelected()));
             load();
         } catch (Exception ex) {
             Ui.error(this, ex);
@@ -77,21 +71,20 @@ public class UserPanel extends JPanel {
     private void editUser() {
         try {
             User u = selected();
-            String n = Ui.ask(this, "Name:", u.getName());
-            if (n == null) {
+            JTextField n = f(u.getName()), un = f(u.getUsername()), pw = f(u.getPassword()), ph = f(u.getPhone()), em = f(u.getEmail());
+            JComboBox<Role> role = new JComboBox<>(Role.values());
+            role.setSelectedItem(u.getRole());
+            JCheckBox active = new JCheckBox("Active", u.isActive());
+            if (!Ui.form(this, "Update User", "Update", new JComponent[]{n, un, pw, role, ph, em, active}, new String[]{"Full Name", "Username", "Password", "Role", "Phone", "Email", "Account Status"})) {
                 return;
             }
-            u.setName(n);
-            String phone = Ui.ask(this, "Phone:", u.getPhone());
-            if (phone == null) {
-                return;
-            }
-            u.setPhone(phone);
-            String email = Ui.ask(this, "Email:", u.getEmail());
-            if (email == null) {
-                return;
-            }
-            u.setEmail(email);
+            u.setName(n.getText().trim());
+            u.setUsername(un.getText().trim());
+            u.setPassword(pw.getText());
+            u.setRole((Role) role.getSelectedItem());
+            u.setPhone(ph.getText().trim());
+            u.setEmail(em.getText().trim());
+            u.setActive(active.isSelected());
             service.updateUser(u);
             load();
         } catch (Exception ex) {
